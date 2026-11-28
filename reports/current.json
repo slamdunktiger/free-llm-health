@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T18:00:17.347489+00:00",
+  "generated_at": "2026-11-28T19:00:16.191622+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 94.88,
+      "latency_ms": 118.68,
       "models_found": 0,
-      "last_probe": "2026-11-28T18:00:06.066968+00:00",
+      "last_probe": "2026-11-28T19:00:05.634939+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 216.75,
+      "latency_ms": 215.72,
       "models_found": 0,
-      "last_probe": "2026-11-28T18:00:09.301019+00:00",
+      "last_probe": "2026-11-28T19:00:08.909356+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 67.27,
+      "latency_ms": 66.6,
       "models_found": 0,
-      "last_probe": "2026-11-28T18:00:04.473251+00:00",
+      "last_probe": "2026-11-28T19:00:04.043253+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 114.68,
-      "models_found": 104,
-      "last_probe": "2026-11-28T18:00:11.032405+00:00",
+      "latency_ms": 126.22,
+      "models_found": 105,
+      "last_probe": "2026-11-28T19:00:10.653440+00:00",
       "models": [
         "thinkingmachines/Inkling-2-Mini",
         "Qwen/Qwen3.8-27B",
@@ -51,12 +51,13 @@
         "google/gemma-4-26B-A4B-it",
         "LiquidAI/LFM3-1.7B",
         "thinkingmachines/Inkling",
+        "meta-llama/Llama-3.2-3B-Instruct",
         "Qwen/Qwen3.5-9B",
         "Qwen/Qwen3.6-35B-A3B",
         "tencent/Hy4",
-        "deepseek-ai/DeepSeek-V4.1-Flash",
         "moonshotai/Kimi-K3",
         "zai-org/GLM-5.3-Flash",
+        "deepseek-ai/DeepSeek-V4.1-Flash",
         "openai/gpt-oss-20b",
         "openai/gpt-oss-120b",
         "zai-org/GLM-5.3",
@@ -66,12 +67,12 @@
         "Qwen/Qwen3.8-2.4T-A95B",
         "mistralai/Mistral-Large-4-1T-A52B",
         "meta-models/Muse-Glimmer-30B",
-        "Qwen/Qwen3-Coder-Next",
         "google/gemma-4-31B-it",
+        "Qwen/Qwen3-Coder-Next",
         "zai-org/GLM-5.2",
         "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
-        "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "MiniMaxAI/MiniMax-M3.1-Flash",
+        "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "Qwen/Qwen3-VL-8B-Instruct",
         "XiaomiMiMo/MiMo-V2.6-Pro-RL",
         "XiaomiMiMo/MiMo-V2.6-Flash-RL",
@@ -149,9 +150,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 195.45,
+      "latency_ms": 199.04,
       "models_found": 0,
-      "last_probe": "2026-11-28T18:00:12.695642+00:00",
+      "last_probe": "2026-11-28T19:00:12.296642+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -159,9 +160,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 89.43,
+      "latency_ms": 72.4,
       "models_found": 30,
-      "last_probe": "2026-11-28T18:00:07.692844+00:00",
+      "last_probe": "2026-11-28T19:00:07.277527+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -200,9 +201,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 67.07,
+      "latency_ms": 73.18,
       "models_found": 1,
-      "last_probe": "2026-11-28T18:00:14.435141+00:00",
+      "last_probe": "2026-11-28T19:00:14.117879+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -212,9 +213,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 120.76,
+      "latency_ms": 137.77,
       "models_found": 10,
-      "last_probe": "2026-11-28T18:00:02.805237+00:00",
+      "last_probe": "2026-11-28T19:00:02.376580+00:00",
       "models": [
         "baidu/ernie-5.5-flash-preview:free",
         "liquid/lfm-3-1.7b:free",
@@ -234,6 +235,6 @@
   "summary": {
     "total_providers": 8,
     "live_providers": 4,
-    "total_models": 145
+    "total_models": 146
   }
 }
