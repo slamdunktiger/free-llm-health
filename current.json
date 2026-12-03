@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T20:00:17.045081+00:00",
+  "generated_at": "2026-12-03T21:00:17.236123+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 104.3,
+      "latency_ms": 117.91,
       "models_found": 0,
-      "last_probe": "2026-12-03T20:00:06.110783+00:00",
+      "last_probe": "2026-12-03T21:00:06.463736+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 216.5,
+      "latency_ms": 213.04,
       "models_found": 0,
-      "last_probe": "2026-12-03T20:00:09.350817+00:00",
+      "last_probe": "2026-12-03T21:00:09.683775+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 75.95,
+      "latency_ms": 65.42,
       "models_found": 0,
-      "last_probe": "2026-12-03T20:00:04.520981+00:00",
+      "last_probe": "2026-12-03T21:00:04.888317+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 165.44,
-      "models_found": 103,
-      "last_probe": "2026-12-03T20:00:11.079797+00:00",
+      "latency_ms": 158.31,
+      "models_found": 102,
+      "last_probe": "2026-12-03T21:00:11.413548+00:00",
       "models": [
         "Amazon-FMR/Ergo",
         "thinkingmachines/Inkling-2-Mini",
@@ -78,14 +78,15 @@
         "XiaomiMiMo/MiMo-V2.6-Flash-RL",
         "google/gemma-3-12b-it",
         "Qwen/Qwen3-14B",
-        "Qwen/Qwen3.6-27B",
         "zai-org/GLM-5.2",
         "meta-models/Muse-Spark-Open-816B-A42B",
         "reflection/Beam-1.0-501B-A23B",
         "Qwen/Qwen3.5-27B",
+        "Qwen/Qwen3.6-27B",
         "ibm-granite/granite-4.2-8b",
         "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
         "google/gemma-3-27b-it",
+        "openai/gpt-oss-safeguard-20b",
         "deepseek-ai/DeepSeek-V3.2",
         "Qwen/Qwen3.5-397B-A17B",
         "Qwen/Qwen3.5-35B-A3B",
@@ -98,7 +99,6 @@
         "microsoft/phi-4",
         "deepseek-ai/DeepSeek-V3",
         "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-        "openai/gpt-oss-safeguard-20b",
         "zai-org/GLM-4.7-Flash",
         "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "inclusionAI/Ling-3.0-flash",
@@ -116,7 +116,6 @@
         "meta-llama/Llama-Guard-4-12B",
         "Qwen/Qwen3-32B",
         "Qwen/Qwen3-235B-A22B-Instruct-2507",
-        "Qwen/Qwen3-Coder-480B-A35B-Instruct",
         "Qwen/Qwen3-30B-A3B-Instruct-2507",
         "Qwen/Qwen3-VL-30B-A3B-Instruct",
         "zai-org/GLM-5",
@@ -148,9 +147,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 214.25,
+      "latency_ms": 217.97,
       "models_found": 0,
-      "last_probe": "2026-12-03T20:00:12.760703+00:00",
+      "last_probe": "2026-12-03T21:00:13.204649+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -158,9 +157,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 69.37,
+      "latency_ms": 74.5,
       "models_found": 31,
-      "last_probe": "2026-12-03T20:00:07.729257+00:00",
+      "last_probe": "2026-12-03T21:00:08.092076+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -200,9 +199,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 65.95,
+      "latency_ms": 90.87,
       "models_found": 1,
-      "last_probe": "2026-12-03T20:00:14.487357+00:00",
+      "last_probe": "2026-12-03T21:00:14.938540+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -212,9 +211,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 98.1,
+      "latency_ms": 168.79,
       "models_found": 12,
-      "last_probe": "2026-12-03T20:00:02.879530+00:00",
+      "last_probe": "2026-12-03T21:00:03.172194+00:00",
       "models": [
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
@@ -236,6 +235,6 @@
   "summary": {
     "total_providers": 8,
     "live_providers": 4,
-    "total_models": 147
+    "total_models": 146
   }
 }
