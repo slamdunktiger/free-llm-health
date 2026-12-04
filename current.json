@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T09:00:16.058005+00:00",
+  "generated_at": "2026-12-04T10:00:16.247405+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 107.21,
+      "latency_ms": 95.69,
       "models_found": 0,
-      "last_probe": "2026-12-04T09:00:05.699844+00:00",
+      "last_probe": "2026-12-04T10:00:05.585194+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 207.15,
+      "latency_ms": 213.21,
       "models_found": 0,
-      "last_probe": "2026-12-04T09:00:08.911552+00:00",
+      "last_probe": "2026-12-04T10:00:08.788676+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 74.04,
+      "latency_ms": 63.16,
       "models_found": 0,
-      "last_probe": "2026-12-04T09:00:04.108205+00:00",
+      "last_probe": "2026-12-04T10:00:04.005178+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,17 +34,17 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 175.8,
+      "latency_ms": 166.96,
       "models_found": 103,
-      "last_probe": "2026-12-04T09:00:10.640833+00:00",
+      "last_probe": "2026-12-04T10:00:10.515371+00:00",
       "models": [
         "Amazon-FMR/Ergo",
         "thinkingmachines/Inkling-2-Mini",
         "Qwen/Qwen3.8-27B",
         "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "Qwen/Qwen3.8-Flash-Next",
-        "moonshotai/Kimi-K3.1-Pro",
         "deepseek-ai/DeepSeek-V4.1-Flash",
+        "moonshotai/Kimi-K3.1-Pro",
         "Qwen/Qwen3.6-35B-A3B",
         "openai/gpt-oss-20b",
         "Qwen/Qwen3.5-9B",
@@ -69,14 +69,14 @@
         "thinkingmachines/Inkling",
         "google/gemma-3-4b-it",
         "meta-llama/Llama-3.3-70B-Instruct",
+        "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
         "Qwen/Qwen3.8-2.4T-A95B",
         "meta-models/Muse-Glimmer-30B",
         "Qwen/Qwen3-VL-8B-Instruct",
         "deepseek-ai/DeepSeek-V4-Flash",
-        "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-        "reflection/Beam-1.0-501B-A23B",
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+        "reflection/Beam-1.0-501B-A23B",
         "Qwen/Qwen3-14B",
         "Qwen/Qwen3.5-35B-A3B",
         "zai-org/GLM-5.2",
@@ -100,12 +100,12 @@
         "zai-org/GLM-4.7-Flash",
         "deepseek-ai/DeepSeek-V4-Pro",
         "MiniMaxAI/MiniMax-M3",
-        "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "inclusionAI/Ling-3.0-flash",
         "Qwen/Qwen2.5-Coder-32B-Instruct",
         "Qwen/Qwen3-32B",
         "deepseek-ai/DeepSeek-R1-0528",
         "moonshotai/Kimi-K2.6",
+        "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "moonshotai/Kimi-K2.7-Code",
         "deepseek-ai/DeepSeek-V4-Pro-0813",
         "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
@@ -148,9 +148,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 221.87,
+      "latency_ms": 211.5,
       "models_found": 0,
-      "last_probe": "2026-12-04T09:00:12.336462+00:00",
+      "last_probe": "2026-12-04T10:00:12.196315+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -158,9 +158,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 69.58,
+      "latency_ms": 70.5,
       "models_found": 31,
-      "last_probe": "2026-12-04T09:00:07.323767+00:00",
+      "last_probe": "2026-12-04T10:00:07.202140+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -200,9 +200,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 64.33,
+      "latency_ms": 62.64,
       "models_found": 1,
-      "last_probe": "2026-12-04T09:00:14.074333+00:00",
+      "last_probe": "2026-12-04T10:00:13.922466+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -212,9 +212,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 166.84,
+      "latency_ms": 105.11,
       "models_found": 12,
-      "last_probe": "2026-12-04T09:00:02.415327+00:00",
+      "last_probe": "2026-12-04T10:00:02.376548+00:00",
       "models": [
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
