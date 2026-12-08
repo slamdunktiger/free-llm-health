@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T16:00:17.193431+00:00",
+  "generated_at": "2026-12-08T17:00:17.457979+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 114.15,
+      "latency_ms": 161.33,
       "models_found": 0,
-      "last_probe": "2026-12-08T16:00:06.276702+00:00",
+      "last_probe": "2026-12-08T17:00:06.648116+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 247.43,
+      "latency_ms": 235.11,
       "models_found": 0,
-      "last_probe": "2026-12-08T16:00:09.539331+00:00",
+      "last_probe": "2026-12-08T17:00:09.914861+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 87.5,
+      "latency_ms": 135.13,
       "models_found": 0,
-      "last_probe": "2026-12-08T16:00:04.496395+00:00",
+      "last_probe": "2026-12-08T17:00:05.001529+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 142.37,
+      "latency_ms": 140.44,
       "models_found": 103,
-      "last_probe": "2026-12-08T16:00:11.306133+00:00",
+      "last_probe": "2026-12-08T17:00:11.665211+00:00",
       "models": [
         "Qwen/Qwen4-35B-A3B",
         "Amazon-FMR/Ergo",
@@ -48,21 +48,21 @@
         "Qwen/Qwen3.5-9B",
         "thinkingmachines/Inkling-2-Small",
         "openai/gpt-oss-20b",
-        "zai-org/GLM-5.3",
         "zai-org/GLM-5.3-Flash",
+        "zai-org/GLM-5.3",
         "deepseek-ai/DeepSeek-V4.1-Flash",
         "meta-llama/Llama-3.1-8B-Instruct",
         "meta-llama/Llama-3.2-3B-Instruct",
         "tencent/Hy4",
         "moonshotai/Kimi-K3",
         "MiniMaxAI/MiniMax-M3.1-Flash",
-        "openai/gpt-oss-120b",
         "LiquidAI/LFM3-1.7B",
+        "openai/gpt-oss-120b",
         "RadixArk/DaisyRose-27B",
-        "google/gemma-4-31B-it",
         "inclusionAI/LingSante-3.1-air-VL",
-        "dphn/Dolphin-Mistral-24B-Venice-Edition",
+        "google/gemma-4-31B-it",
         "tencent/Hy4-flash",
+        "dphn/Dolphin-Mistral-24B-Venice-Edition",
         "Qwen/Qwen3-Coder-Next",
         "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "meta-models/Muse-Glimmer-30B",
@@ -148,9 +148,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 239.78,
+      "latency_ms": 191.63,
       "models_found": 0,
-      "last_probe": "2026-12-08T16:00:12.991132+00:00",
+      "last_probe": "2026-12-08T17:00:13.324807+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -158,9 +158,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 74.57,
+      "latency_ms": 69.99,
       "models_found": 32,
-      "last_probe": "2026-12-08T16:00:07.923834+00:00",
+      "last_probe": "2026-12-08T17:00:08.327411+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -201,9 +201,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 74.55,
+      "latency_ms": 214.55,
       "models_found": 1,
-      "last_probe": "2026-12-08T16:00:14.746755+00:00",
+      "last_probe": "2026-12-08T17:00:15.026851+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -213,10 +213,11 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 182.17,
-      "models_found": 11,
-      "last_probe": "2026-12-08T16:00:02.767041+00:00",
+      "latency_ms": 173.53,
+      "models_found": 12,
+      "last_probe": "2026-12-08T17:00:03.296432+00:00",
       "models": [
+        "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
@@ -236,6 +237,6 @@
   "summary": {
     "total_providers": 8,
     "live_providers": 4,
-    "total_models": 147
+    "total_models": 148
   }
 }
