@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T10:00:15.947034+00:00",
+  "generated_at": "2026-12-09T11:00:15.787888+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 87.61,
+      "latency_ms": 94.93,
       "models_found": 0,
-      "last_probe": "2026-12-09T10:00:05.953041+00:00",
+      "last_probe": "2026-12-09T11:00:05.828388+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 218.71,
+      "latency_ms": 212.46,
       "models_found": 0,
-      "last_probe": "2026-12-09T10:00:09.161695+00:00",
+      "last_probe": "2026-12-09T11:00:09.033182+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 68.46,
+      "latency_ms": 66.43,
       "models_found": 0,
-      "last_probe": "2026-12-09T10:00:04.367530+00:00",
+      "last_probe": "2026-12-09T11:00:04.247115+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 126.81,
-      "models_found": 103,
-      "last_probe": "2026-12-09T10:00:10.910966+00:00",
+      "latency_ms": 143.78,
+      "models_found": 101,
+      "last_probe": "2026-12-09T11:00:10.765634+00:00",
       "models": [
         "Qwen/Qwen4-35B-A3B",
         "Amazon-FMR/Ergo",
@@ -58,7 +58,6 @@
         "inclusionAI/LingSante-3.1-air-VL",
         "openai/gpt-oss-120b",
         "MiniMaxAI/MiniMax-M3.1-Flash",
-        "LiquidAI/LFM3-1.7B",
         "RadixArk/DaisyRose-27B",
         "google/gemma-4-31B-it",
         "tencent/Hy4-flash",
@@ -78,10 +77,10 @@
         "XiaomiMiMo/MiMo-V2.6-Pro-RL",
         "XiaomiMiMo/MiMo-V2.6-Flash-RL",
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-        "Qwen/Qwen3-VL-8B-Instruct",
         "mistralai/Mistral-Large-4-1T-A52B",
         "meta-llama/Llama-3.3-70B-Instruct",
         "google/gemma-3-12b-it",
+        "Qwen/Qwen3-VL-8B-Instruct",
         "LiquidAI/LFM2.5-24B-A2B",
         "Qwen/Qwen2.5-Coder-32B-Instruct",
         "microsoft/phi-4",
@@ -125,7 +124,6 @@
         "google/gemma-3-27b-it",
         "google/gemma-2-27b-it",
         "meta-llama/Llama-3.1-70B-Instruct",
-        "deepseek-ai/DeepSeek-V3",
         "Qwen/Qwen2.5-VL-72B-Instruct",
         "deepseek-ai/DeepSeek-V3-0324",
         "ByteDance-Seed/UI-TARS-1.5-7B",
@@ -148,9 +146,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 192.02,
+      "latency_ms": 187.05,
       "models_found": 0,
-      "last_probe": "2026-12-09T10:00:12.555897+00:00",
+      "last_probe": "2026-12-09T11:00:12.427513+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -158,9 +156,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 75.91,
+      "latency_ms": 71.56,
       "models_found": 33,
-      "last_probe": "2026-12-09T10:00:07.557923+00:00",
+      "last_probe": "2026-12-09T11:00:07.445589+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -202,9 +200,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 59.91,
+      "latency_ms": 55.73,
       "models_found": 1,
-      "last_probe": "2026-12-09T10:00:14.263185+00:00",
+      "last_probe": "2026-12-09T11:00:14.131788+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -214,9 +212,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 111.6,
+      "latency_ms": 80.36,
       "models_found": 12,
-      "last_probe": "2026-12-09T10:00:02.728102+00:00",
+      "last_probe": "2026-12-09T11:00:02.643810+00:00",
       "models": [
         "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
@@ -238,6 +236,6 @@
   "summary": {
     "total_providers": 8,
     "live_providers": 4,
-    "total_models": 149
+    "total_models": 147
   }
 }
