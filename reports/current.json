@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T16:00:16.832011+00:00",
+  "generated_at": "2026-12-14T17:00:16.602705+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 98.56,
+      "latency_ms": 105.96,
       "models_found": 0,
-      "last_probe": "2026-12-14T16:00:06.274094+00:00",
+      "last_probe": "2026-12-14T17:00:06.257466+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 216.58,
+      "latency_ms": 221.49,
       "models_found": 0,
-      "last_probe": "2026-12-14T16:00:09.499767+00:00",
+      "last_probe": "2026-12-14T17:00:09.466736+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 76.03,
+      "latency_ms": 99.02,
       "models_found": 0,
-      "last_probe": "2026-12-14T16:00:04.678586+00:00",
+      "last_probe": "2026-12-14T17:00:04.641158+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 140.13,
+      "latency_ms": 143.69,
       "models_found": 105,
-      "last_probe": "2026-12-14T16:00:11.239401+00:00",
+      "last_probe": "2026-12-14T17:00:11.202038+00:00",
       "models": [
         "Qwen/Qwen4-35B-A3B",
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,10 +47,10 @@
         "Qwen/Qwen3.8-27B",
         "Qwen/Qwen3.8-Flash-Next",
         "zai-org/GLM-5.3",
-        "meta-llama/Llama-3.1-8B-Instruct",
         "thinkingmachines/Inkling-2-Small",
-        "zai-org/GLM-5.3-Flash",
+        "meta-llama/Llama-3.1-8B-Instruct",
         "deepseek-ai/DeepSeek-V4.1-Flash",
+        "zai-org/GLM-5.3-Flash",
         "LiquidAI/LFM3-1.7B",
         "Qwen/Qwen3.5-9B",
         "google/gemma-4-26B-A4B-it",
@@ -68,13 +68,13 @@
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "meta-llama/Llama-3.3-70B-Instruct",
         "google/gemma-3-12b-it",
+        "deepseek-ai/DeepSeek-V3.2",
         "deepseek-ai/DeepSeek-V4-Flash",
         "dphn/Dolphin-Mistral-24B-Venice-Edition",
-        "deepseek-ai/DeepSeek-V3.2",
-        "meta-models/Muse-Spark-Open-816B-A42B",
         "LiquidAI/LFM2.5-24B-A2B",
         "Qwen/Qwen3-Coder-Next",
         "thinkingmachines/Inkling",
+        "meta-models/Muse-Spark-Open-816B-A42B",
         "Qwen/Qwen3-14B",
         "deepseek-ai/DeepSeek-V4-Pro",
         "XiaomiMiMo/MiMo-V2.6-Pro-RL",
@@ -150,9 +150,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 188.82,
+      "latency_ms": 235.8,
       "models_found": 0,
-      "last_probe": "2026-12-14T16:00:12.923865+00:00",
+      "last_probe": "2026-12-14T17:00:12.861603+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -160,9 +160,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 83.98,
+      "latency_ms": 73.12,
       "models_found": 33,
-      "last_probe": "2026-12-14T16:00:07.890763+00:00",
+      "last_probe": "2026-12-14T17:00:07.880294+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -204,9 +204,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 77.74,
+      "latency_ms": 74.15,
       "models_found": 1,
-      "last_probe": "2026-12-14T16:00:14.622033+00:00",
+      "last_probe": "2026-12-14T17:00:14.610906+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -216,9 +216,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 129.53,
+      "latency_ms": 235.88,
       "models_found": 13,
-      "last_probe": "2026-12-14T16:00:03.027117+00:00",
+      "last_probe": "2026-12-14T17:00:02.877350+00:00",
       "models": [
         "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
