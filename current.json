@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T09:00:16.795710+00:00",
+  "generated_at": "2026-12-14T10:00:16.093160+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 86.39,
+      "latency_ms": 95.43,
       "models_found": 0,
-      "last_probe": "2026-12-14T09:00:06.106711+00:00",
+      "last_probe": "2026-12-14T10:00:05.484668+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 215.99,
+      "latency_ms": 204.32,
       "models_found": 0,
-      "last_probe": "2026-12-14T09:00:09.308548+00:00",
+      "last_probe": "2026-12-14T10:00:08.714086+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 75.26,
+      "latency_ms": 73.53,
       "models_found": 0,
-      "last_probe": "2026-12-14T09:00:04.512970+00:00",
+      "last_probe": "2026-12-14T10:00:03.888951+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 139.04,
-      "models_found": 103,
-      "last_probe": "2026-12-14T09:00:11.043734+00:00",
+      "latency_ms": 127.32,
+      "models_found": 104,
+      "last_probe": "2026-12-14T10:00:10.438317+00:00",
       "models": [
         "Qwen/Qwen4-35B-A3B",
         "Amazon-FMR/Ergo",
@@ -46,8 +46,8 @@
         "Qwen/Qwen3.8-27B",
         "Qwen/Qwen3.8-Flash-Next",
         "zai-org/GLM-5.3",
-        "meta-llama/Llama-3.1-8B-Instruct",
         "thinkingmachines/Inkling-2-Small",
+        "meta-llama/Llama-3.1-8B-Instruct",
         "zai-org/GLM-5.3-Flash",
         "LiquidAI/LFM3-1.7B",
         "Qwen/Qwen3.5-9B",
@@ -55,18 +55,18 @@
         "deepseek-ai/DeepSeek-V4.1-Flash",
         "openai/gpt-oss-120b",
         "google/gemma-4-31B-it",
-        "tencent/Hy4-flash",
         "meta-llama/Llama-3.2-3B-Instruct",
+        "tencent/Hy4-flash",
         "openai/gpt-oss-20b",
-        "moonshotai/Kimi-K3",
         "tencent/Hy4",
+        "moonshotai/Kimi-K3",
         "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "google/gemma-3-4b-it",
         "meta-models/Muse-Glimmer-30B",
-        "google/gemma-3-12b-it",
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "MiniMaxAI/MiniMax-M3.1-Flash",
         "meta-llama/Llama-3.3-70B-Instruct",
+        "google/gemma-3-12b-it",
         "deepseek-ai/DeepSeek-V4-Flash",
         "deepseek-ai/DeepSeek-V3.2",
         "meta-models/Muse-Spark-Open-816B-A42B",
@@ -76,10 +76,10 @@
         "Qwen/Qwen3-Coder-Next",
         "Qwen/Qwen3.6-35B-A3B",
         "thinkingmachines/Inkling",
-        "XiaomiMiMo/MiMo-V2.6-Pro-RL",
         "RadixArk/DaisyRose-27B",
         "Qwen/Qwen3-VL-8B-Instruct",
         "deepseek-ai/DeepSeek-V4-Pro",
+        "XiaomiMiMo/MiMo-V2.6-Pro-RL",
         "mistralai/Mistral-Large-4-1T-A52B",
         "inclusionAI/LingSante-3.1-air-VL",
         "Qwen/Qwen3.5-35B-A3B",
@@ -110,6 +110,7 @@
         "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
         "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
         "meta-llama/Llama-3.1-70B-Instruct",
+        "Qwen/Qwen2.5-VL-72B-Instruct",
         "openai/gpt-oss-safeguard-20b",
         "Qwen/Qwen3-VL-235B-A22B-Instruct",
         "zai-org/GLM-4.6",
@@ -121,6 +122,7 @@
         "MiniMaxAI/MiniMax-M2.5",
         "Qwen/Qwen3.5-397B-A17B",
         "Qwen/Qwen3.6-27B",
+        "inclusionAI/Ling-3.0-flash",
         "inclusionAI/Ling-3.0-flash-VL",
         "Gryphe/MythoMax-L2-13b",
         "Sao10K/L3-8B-Lunaris-v1",
@@ -139,7 +141,6 @@
         "RekaAI/reka-edge-2603",
         "moonshotai/Kimi-K2.6",
         "CohereLabs/command-a-plus-05-2026-bf16",
-        "inclusionAI/Ling-3.0-flash",
         "ibm-granite/granite-4.2-8b"
       ],
       "is_live": true,
@@ -148,9 +149,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 202.84,
+      "latency_ms": 188.05,
       "models_found": 0,
-      "last_probe": "2026-12-14T09:00:12.705394+00:00",
+      "last_probe": "2026-12-14T10:00:12.082861+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -158,9 +159,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 69.24,
+      "latency_ms": 73.86,
       "models_found": 33,
-      "last_probe": "2026-12-14T09:00:07.715464+00:00",
+      "last_probe": "2026-12-14T10:00:07.106530+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -202,9 +203,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 72.25,
+      "latency_ms": 64.95,
       "models_found": 1,
-      "last_probe": "2026-12-14T09:00:14.427779+00:00",
+      "last_probe": "2026-12-14T10:00:13.796937+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -214,9 +215,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 124.15,
-      "models_found": 11,
-      "last_probe": "2026-12-14T09:00:02.866438+00:00",
+      "latency_ms": 178.0,
+      "models_found": 13,
+      "last_probe": "2026-12-14T10:00:02.176565+00:00",
       "models": [
         "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
@@ -224,6 +225,8 @@
         "scaledown/toolcall:free",
         "liquid/lfm-3-1.7b:free",
         "nvidia/nemotron-3.5-super-vl:free",
+        "~z-ai/glm-latest:free",
+        "z-ai/glm-5.3:free",
         "nvidia/nemotron-3.5-lightning:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -237,6 +240,6 @@
   "summary": {
     "total_providers": 8,
     "live_providers": 4,
-    "total_models": 148
+    "total_models": 151
   }
 }
