@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T18:00:16.507928+00:00",
+  "generated_at": "2026-12-15T19:00:16.013793+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 94.94,
+      "latency_ms": 107.35,
       "models_found": 0,
-      "last_probe": "2026-12-15T18:00:06.167731+00:00",
+      "last_probe": "2026-12-15T19:00:05.927091+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 222.17,
+      "latency_ms": 218.99,
       "models_found": 0,
-      "last_probe": "2026-12-15T18:00:09.369191+00:00",
+      "last_probe": "2026-12-15T19:00:09.133755+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 82.05,
+      "latency_ms": 90.31,
       "models_found": 0,
-      "last_probe": "2026-12-15T18:00:04.546536+00:00",
+      "last_probe": "2026-12-15T19:00:04.314779+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 127.77,
-      "models_found": 107,
-      "last_probe": "2026-12-15T18:00:11.107898+00:00",
+      "latency_ms": 159.64,
+      "models_found": 106,
+      "last_probe": "2026-12-15T19:00:10.864094+00:00",
       "models": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "Qwen/Qwen4-35B-A3B",
@@ -67,10 +67,10 @@
         "MiniMaxAI/MiniMax-M3.1-Flash",
         "tencent/Hy4",
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-        "dphn/Dolphin-Mistral-24B-Venice-Edition",
         "deepseek-ai/DeepSeek-V4-Flash",
-        "meta-llama/Llama-3.3-70B-Instruct",
+        "dphn/Dolphin-Mistral-24B-Venice-Edition",
         "deepseek-ai/DeepSeek-V4-Pro",
+        "meta-llama/Llama-3.3-70B-Instruct",
         "LiquidAI/LFM2.5-24B-A2B",
         "Qwen/Qwen3-VL-8B-Instruct",
         "Qwen/Qwen3-Coder-Next",
@@ -80,7 +80,6 @@
         "deepseek-ai/DeepSeek-V3.2",
         "thinkingmachines/Inkling",
         "Qwen/Qwen3.6-35B-A3B",
-        "Qwen/Qwen3-14B",
         "Qwen/Qwen3.5-35B-A3B",
         "thinkingmachines/Inkling-Small",
         "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -152,9 +151,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 203.55,
+      "latency_ms": 204.6,
       "models_found": 0,
-      "last_probe": "2026-12-15T18:00:12.764301+00:00",
+      "last_probe": "2026-12-15T19:00:12.553584+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -162,9 +161,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 70.85,
+      "latency_ms": 70.21,
       "models_found": 34,
-      "last_probe": "2026-12-15T18:00:07.776857+00:00",
+      "last_probe": "2026-12-15T19:00:07.547551+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -207,9 +206,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 112.41,
+      "latency_ms": 69.19,
       "models_found": 1,
-      "last_probe": "2026-12-15T18:00:14.507379+00:00",
+      "last_probe": "2026-12-15T19:00:14.268064+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -219,10 +218,11 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 126.41,
-      "models_found": 13,
-      "last_probe": "2026-12-15T18:00:02.899761+00:00",
+      "latency_ms": 167.81,
+      "models_found": 14,
+      "last_probe": "2026-12-15T19:00:02.616478+00:00",
       "models": [
+        "scaledown/toolcall-fast:free",
         "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
