@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T00:00:16.553177+00:00",
+  "generated_at": "2026-12-17T01:00:16.011268+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 119.26,
+      "latency_ms": 153.21,
       "models_found": 0,
-      "last_probe": "2026-12-17T00:00:06.055543+00:00",
+      "last_probe": "2026-12-17T01:00:05.824471+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 215.31,
+      "latency_ms": 215.62,
       "models_found": 0,
-      "last_probe": "2026-12-17T00:00:09.293831+00:00",
+      "last_probe": "2026-12-17T01:00:09.090411+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 83.52,
+      "latency_ms": 74.19,
       "models_found": 0,
-      "last_probe": "2026-12-17T00:00:04.449213+00:00",
+      "last_probe": "2026-12-17T01:00:04.228861+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 145.76,
-      "models_found": 107,
-      "last_probe": "2026-12-17T00:00:11.037524+00:00",
+      "latency_ms": 140.07,
+      "models_found": 106,
+      "last_probe": "2026-12-17T01:00:10.816743+00:00",
       "models": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "Qwen/Qwen4-35B-A3B",
@@ -63,9 +63,9 @@
         "meta-models/Muse-Glimmer-30B",
         "moonshotai/Kimi-K3",
         "MiniMaxAI/MiniMax-M3.1-Flash",
-        "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "dphn/Dolphin-Mistral-24B-Venice-Edition",
         "deepseek-ai/DeepSeek-V4-Flash",
+        "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
         "google/gemma-3-12b-it",
         "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "deepseek-ai/DeepSeek-V4-Pro",
@@ -122,7 +122,6 @@
         "Qwen/Qwen3.5-397B-A17B",
         "MiniMaxAI/MiniMax-M2.7",
         "Sao10K/L3-8B-Lunaris-v1",
-        "CohereLabs/c4ai-command-r-08-2024",
         "CohereLabs/c4ai-command-r-plus-08-2024",
         "Qwen/Qwen2.5-72B-Instruct",
         "CohereLabs/c4ai-command-r7b-12-2024",
@@ -152,9 +151,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 196.02,
+      "latency_ms": 202.19,
       "models_found": 0,
-      "last_probe": "2026-12-17T00:00:12.782017+00:00",
+      "last_probe": "2026-12-17T01:00:12.477878+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -162,9 +161,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 73.51,
+      "latency_ms": 67.38,
       "models_found": 33,
-      "last_probe": "2026-12-17T00:00:07.693332+00:00",
+      "last_probe": "2026-12-17T01:00:07.508741+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -206,9 +205,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 76.53,
+      "latency_ms": 62.28,
       "models_found": 1,
-      "last_probe": "2026-12-17T00:00:14.500876+00:00",
+      "last_probe": "2026-12-17T01:00:14.195605+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -218,9 +217,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 225.41,
+      "latency_ms": 216.1,
       "models_found": 13,
-      "last_probe": "2026-12-17T00:00:02.640169+00:00",
+      "last_probe": "2026-12-17T01:00:02.493531+00:00",
       "models": [
         "scaledown/toolcall-fast:free",
         "~recursive/flint-latest:free",
@@ -243,6 +242,6 @@
   "summary": {
     "total_providers": 8,
     "live_providers": 4,
-    "total_models": 154
+    "total_models": 153
   }
 }
