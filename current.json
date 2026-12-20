@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T18:00:16.038731+00:00",
+  "generated_at": "2026-12-20T19:00:16.143804+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 94.74,
+      "latency_ms": 88.07,
       "models_found": 0,
-      "last_probe": "2026-12-20T18:00:05.852030+00:00",
+      "last_probe": "2026-12-20T19:00:06.132715+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 217.27,
+      "latency_ms": 209.92,
       "models_found": 0,
-      "last_probe": "2026-12-20T18:00:09.053746+00:00",
+      "last_probe": "2026-12-20T19:00:09.330353+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 72.53,
+      "latency_ms": 60.4,
       "models_found": 0,
-      "last_probe": "2026-12-20T18:00:04.263246+00:00",
+      "last_probe": "2026-12-20T19:00:04.559860+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 154.96,
+      "latency_ms": 145.18,
       "models_found": 109,
-      "last_probe": "2026-12-20T18:00:10.782114+00:00",
+      "last_probe": "2026-12-20T19:00:11.051120+00:00",
       "models": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -63,20 +63,20 @@
         "zai-org/GLM-5.3-Flash",
         "meta-llama/Llama-3.2-3B-Instruct",
         "deepseek-ai/DeepSeek-V4-Pro",
-        "google/gemma-3-4b-it",
         "Qwen/Qwen3.6-35B-A3B",
+        "google/gemma-3-4b-it",
         "meta-models/Muse-Spark-Open-816B-A42B",
         "deepseek-ai/DeepSeek-V4-Flash",
         "Qwen/Qwen3-VL-8B-Instruct",
         "tencent/Hy4-flash",
         "dphn/Dolphin-Mistral-24B-Venice-Edition",
-        "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "moonshotai/Kimi-K3",
+        "Qwen/Qwen3-Coder-30B-A3B-Instruct",
         "mistralai/Mistral-Large-4-1T-A52B",
-        "MiniMaxAI/MiniMax-M3.1-Flash",
         "meta-llama/Llama-3.3-70B-Instruct",
         "google/gemma-3-12b-it",
         "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "MiniMaxAI/MiniMax-M3.1-Flash",
         "Qwen/Qwen3-Coder-Next",
         "thinkingmachines/Inkling",
         "meta-llama/Llama-4-Scout-17B-16E-Instruct",
@@ -154,9 +154,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 188.57,
+      "latency_ms": 221.69,
       "models_found": 0,
-      "last_probe": "2026-12-20T18:00:12.456481+00:00",
+      "last_probe": "2026-12-20T19:00:12.711855+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -164,9 +164,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 80.75,
+      "latency_ms": 79.3,
       "models_found": 33,
-      "last_probe": "2026-12-20T18:00:07.459404+00:00",
+      "last_probe": "2026-12-20T19:00:07.732767+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -208,9 +208,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 88.23,
+      "latency_ms": 62.37,
       "models_found": 1,
-      "last_probe": "2026-12-20T18:00:14.155714+00:00",
+      "last_probe": "2026-12-20T19:00:14.442494+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -220,9 +220,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 91.35,
+      "latency_ms": 101.31,
       "models_found": 14,
-      "last_probe": "2026-12-20T18:00:02.650911+00:00",
+      "last_probe": "2026-12-20T19:00:02.938554+00:00",
       "models": [
         "prime-intellect/intellect-4:free",
         "scaledown/toolcall-fast:free",
