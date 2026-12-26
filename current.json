@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T05:00:16.864776+00:00",
+  "generated_at": "2026-12-26T06:00:16.341938+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 115.38,
+      "latency_ms": 89.86,
       "models_found": 0,
-      "last_probe": "2026-12-26T05:00:06.568359+00:00",
+      "last_probe": "2026-12-26T06:00:05.505388+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 204.69,
+      "latency_ms": 204.28,
       "models_found": 0,
-      "last_probe": "2026-12-26T05:00:09.787838+00:00",
+      "last_probe": "2026-12-26T06:00:08.735405+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 227.33,
+      "latency_ms": 61.66,
       "models_found": 0,
-      "last_probe": "2026-12-26T05:00:04.831451+00:00",
+      "last_probe": "2026-12-26T06:00:03.929406+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 252.61,
+      "latency_ms": 418.71,
       "models_found": 107,
-      "last_probe": "2026-12-26T05:00:11.504252+00:00",
+      "last_probe": "2026-12-26T06:00:10.463107+00:00",
       "models": [
         "meta-models/Muse-Glimmer-1.5-30B",
         "mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -50,8 +50,8 @@
         "moonshotai/Kimi-K3.1-Pro",
         "meta-models/Muse-Glimmer-30B",
         "meta-llama/Llama-3.1-8B-Instruct",
-        "Qwen/Qwen3.8-27B",
         "LiquidAI/LFM3-1.7B",
+        "Qwen/Qwen3.8-27B",
         "deepseek-ai/DeepSeek-V4.1-Flash",
         "Amazon-FMR/Ergo",
         "Qwen/Qwen3.5-9B",
@@ -71,6 +71,7 @@
         "Qwen/Qwen3.6-35B-A3B",
         "moonshotai/Kimi-K3",
         "tencent/Hy4-flash",
+        "microsoft/phi-4",
         "thinkingmachines/Inkling",
         "Qwen/Qwen3-VL-8B-Instruct",
         "mistralai/Mistral-Large-4-1T-A52B",
@@ -125,7 +126,6 @@
         "zai-org/GLM-4.7",
         "moonshotai/Kimi-K2.6",
         "CohereLabs/command-a-plus-05-2026-bf16",
-        "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
         "inclusionAI/LingSante-3.1-air-VL",
         "Gryphe/MythoMax-L2-13b",
         "google/gemma-2-27b-it",
@@ -152,9 +152,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 202.49,
+      "latency_ms": 187.85,
       "models_found": 0,
-      "last_probe": "2026-12-26T05:00:13.277639+00:00",
+      "last_probe": "2026-12-26T06:00:12.400578+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -162,9 +162,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 72.83,
+      "latency_ms": 96.88,
       "models_found": 33,
-      "last_probe": "2026-12-26T05:00:08.195738+00:00",
+      "last_probe": "2026-12-26T06:00:07.103006+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -206,9 +206,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 60.69,
+      "latency_ms": 79.51,
       "models_found": 1,
-      "last_probe": "2026-12-26T05:00:14.988748+00:00",
+      "last_probe": "2026-12-26T06:00:14.097547+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -218,9 +218,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 120.51,
+      "latency_ms": 103.22,
       "models_found": 14,
-      "last_probe": "2026-12-26T05:00:03.183009+00:00",
+      "last_probe": "2026-12-26T06:00:02.301487+00:00",
       "models": [
         "prime-intellect/intellect-4:free",
         "~recursive/flint-latest:free",
