@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T11:00:15.995824+00:00",
+  "generated_at": "2026-12-28T12:00:16.905540+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 85.46,
+      "latency_ms": 104.92,
       "models_found": 0,
-      "last_probe": "2026-12-28T11:00:05.510259+00:00",
+      "last_probe": "2026-12-28T12:00:06.046313+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 207.31,
+      "latency_ms": 207.97,
       "models_found": 0,
-      "last_probe": "2026-12-28T11:00:08.697916+00:00",
+      "last_probe": "2026-12-28T12:00:09.250825+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 62.15,
+      "latency_ms": 57.99,
       "models_found": 0,
-      "last_probe": "2026-12-28T11:00:03.935344+00:00",
+      "last_probe": "2026-12-28T12:00:04.480328+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 202.76,
+      "latency_ms": 278.77,
       "models_found": 109,
-      "last_probe": "2026-12-28T11:00:10.412526+00:00",
+      "last_probe": "2026-12-28T12:00:10.969309+00:00",
       "models": [
         "zai-org/GLM-5.4",
         "meta-models/Muse-Glimmer-1.5-30B",
@@ -51,8 +51,8 @@
         "Qwen/Qwen3.8-27B",
         "meta-llama/Llama-3.1-8B-Instruct",
         "LiquidAI/LFM3-1.7B",
-        "deepseek-ai/DeepSeek-V4.1-Flash",
         "meta-models/Muse-Glimmer-30B",
+        "deepseek-ai/DeepSeek-V4.1-Flash",
         "Amazon-FMR/Ergo",
         "zai-org/GLM-5.3",
         "meta-llama/Llama-3.2-3B-Instruct",
@@ -79,6 +79,7 @@
         "google/gemma-3-12b-it",
         "XiaomiMiMo/MiMo-V2.6-Pro-RL",
         "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+        "mistralai/Mistral-Large-4-1T-A52B",
         "reflection/Beam-1.0-501B-A23B",
         "MiniMaxAI/MiniMax-M3.1-Flash",
         "tencent/Hy4",
@@ -88,7 +89,6 @@
         "deepseek-ai/DeepSeek-V3.2",
         "thinkingmachines/Inkling",
         "meta-models/Muse-Spark-Open-816B-A42B",
-        "mistralai/Mistral-Large-4-1T-A52B",
         "meta-llama/Llama-3.3-70B-Instruct",
         "zai-org/GLM-4.7",
         "zai-org/GLM-4.7-Flash",
@@ -154,9 +154,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 192.19,
+      "latency_ms": 317.07,
       "models_found": 0,
-      "last_probe": "2026-12-28T11:00:12.137010+00:00",
+      "last_probe": "2026-12-28T12:00:12.761880+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -164,9 +164,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 70.39,
+      "latency_ms": 71.6,
       "models_found": 33,
-      "last_probe": "2026-12-28T11:00:07.107285+00:00",
+      "last_probe": "2026-12-28T12:00:07.665220+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -208,9 +208,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 64.1,
+      "latency_ms": 54.63,
       "models_found": 1,
-      "last_probe": "2026-12-28T11:00:13.893625+00:00",
+      "last_probe": "2026-12-28T12:00:14.585954+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -220,9 +220,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 82.3,
+      "latency_ms": 72.82,
       "models_found": 14,
-      "last_probe": "2026-12-28T11:00:02.336255+00:00",
+      "last_probe": "2026-12-28T12:00:02.882473+00:00",
       "models": [
         "prime-intellect/intellect-4:free",
         "~recursive/flint-latest:free",
