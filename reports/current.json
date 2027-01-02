@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T09:00:16.198616+00:00",
+  "generated_at": "2027-01-02T10:00:16.563914+00:00",
   "providers": [
     {
       "provider_id": "cerebras_free",
       "status_code": 403,
-      "latency_ms": 86.51,
+      "latency_ms": 84.36,
       "models_found": 0,
-      "last_probe": "2027-01-02T09:00:05.863566+00:00",
+      "last_probe": "2027-01-02T10:00:06.211413+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 403: Forbidden"
@@ -14,9 +14,9 @@
     {
       "provider_id": "github_models",
       "status_code": 0,
-      "latency_ms": 203.06,
+      "latency_ms": 198.84,
       "models_found": 0,
-      "last_probe": "2027-01-02T09:00:09.058215+00:00",
+      "last_probe": "2027-01-02T10:00:09.449446+00:00",
       "models": [],
       "is_live": false,
       "error": "Expecting value: line 1 column 1 (char 0)"
@@ -24,9 +24,9 @@
     {
       "provider_id": "groq_free",
       "status_code": 401,
-      "latency_ms": 63.58,
+      "latency_ms": 66.76,
       "models_found": 0,
-      "last_probe": "2027-01-02T09:00:04.280612+00:00",
+      "last_probe": "2027-01-02T10:00:04.623896+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -34,9 +34,9 @@
     {
       "provider_id": "huggingface",
       "status_code": 200,
-      "latency_ms": 130.71,
+      "latency_ms": 229.64,
       "models_found": 108,
-      "last_probe": "2027-01-02T09:00:10.773766+00:00",
+      "last_probe": "2027-01-02T10:00:11.164548+00:00",
       "models": [
         "Qwen/Qwen4-35B-A3B",
         "meta-models/Muse-Glimmer-1.5-30B",
@@ -60,8 +60,8 @@
         "PrimeIntellect/INTELLECT-4",
         "meta-llama/Llama-3.2-3B-Instruct",
         "google/gemma-4-31B-it",
-        "openai/gpt-oss-20b",
         "meta-models/Muse-Glimmer-30B",
+        "openai/gpt-oss-20b",
         "deepseek-ai/DeepSeek-V4-Pro",
         "thinkingmachines/Inkling-2-Small",
         "Qwen/Qwen3.6-35B-A3B",
@@ -70,12 +70,12 @@
         "zai-org/GLM-4.7-Flash",
         "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
         "zai-org/GLM-5.3",
-        "deepseek-ai/DeepSeek-V4-Flash",
         "google/gemma-3-12b-it",
-        "Qwen/Qwen3-Coder-Next",
         "google/gemma-3-4b-it",
-        "deepseek-ai/DeepSeek-V3.2",
+        "Qwen/Qwen3-Coder-Next",
+        "deepseek-ai/DeepSeek-V4-Flash",
         "google/gemma-3-27b-it",
+        "deepseek-ai/DeepSeek-V3.2",
         "meta-llama/Llama-3.3-70B-Instruct",
         "Qwen/Qwen3.6-27B",
         "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
@@ -153,9 +153,9 @@
     {
       "provider_id": "mistral",
       "status_code": 401,
-      "latency_ms": 206.46,
+      "latency_ms": 198.62,
       "models_found": 0,
-      "last_probe": "2027-01-02T09:00:12.427183+00:00",
+      "last_probe": "2027-01-02T10:00:12.927776+00:00",
       "models": [],
       "is_live": false,
       "error": "HTTP Error 401: Unauthorized"
@@ -163,9 +163,9 @@
     {
       "provider_id": "nvidia_nim",
       "status_code": 200,
-      "latency_ms": 70.7,
+      "latency_ms": 69.89,
       "models_found": 33,
-      "last_probe": "2027-01-02T09:00:07.471764+00:00",
+      "last_probe": "2027-01-02T10:00:07.844060+00:00",
       "models": [
         "bigcode/starcoder2-15b",
         "fastino/gliner2-pii",
@@ -207,9 +207,9 @@
     {
       "provider_id": "openrouter_chat",
       "status_code": 200,
-      "latency_ms": 60.05,
+      "latency_ms": 56.57,
       "models_found": 1,
-      "last_probe": "2027-01-02T09:00:14.159321+00:00",
+      "last_probe": "2027-01-02T10:00:14.641369+00:00",
       "models": [
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       ],
@@ -219,9 +219,9 @@
     {
       "provider_id": "openrouter_free",
       "status_code": 200,
-      "latency_ms": 79.09,
+      "latency_ms": 78.19,
       "models_found": 14,
-      "last_probe": "2027-01-02T09:00:02.659663+00:00",
+      "last_probe": "2027-01-02T10:00:03.027428+00:00",
       "models": [
         "prime-intellect/intellect-4:free",
         "~recursive/flint-latest:free",
